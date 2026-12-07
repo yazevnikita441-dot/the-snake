@@ -1,6 +1,7 @@
 """Классическая игра «Змейка» на Pygame."""
 
 import random
+
 import pygame
 
 
