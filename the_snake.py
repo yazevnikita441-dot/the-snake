@@ -4,7 +4,6 @@ import random
 
 import pygame
 
-
 # Размеры игрового поля и сетки.
 SCREEN_WIDTH, SCREEN_HEIGHT = 640, 480
 GRID_SIZE = 20
